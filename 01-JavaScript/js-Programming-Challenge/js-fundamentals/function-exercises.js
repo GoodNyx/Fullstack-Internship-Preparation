@@ -255,22 +255,16 @@
 // console.log(
 //   "Total VAT (7.5%):".padEnd(22) + `₦${totalVAT.toLocaleString("en-NG")}`,
 // );
-
+//
 // console.log("------------------------------------------");
-
+//
 // console.log(
 //   "GRAND TOTAL:".padEnd(22) + `₦${grandTotal.toLocaleString("en-NG")}`,
 // );
-
+//
 // console.log("==========================================");
 // console.log("       Thank you for your purchase!");
 // console.log("==========================================");
-
-// const calculateArea = function (length, width) {
-//   return length * width;
-// };
-
-// console.log(`The area is ${calculateArea(500, 2)}`);
 
 /*Employee Salary Calculator
 Let's apply function expressions to a real-world business scenario.
@@ -292,11 +286,8 @@ Below ₦100,000	2%
 ₦400,000 and above	15%
 */
 
-// ================================================
-//       EMPLOYEE SALARY & BONUS CALCULATOR
-// ================================================
+// Employee Salary & Bonus Calculator
 
-// Employee information
 const employees = ["Goodnews", "Chidera", "Emmanuel", "Amara"];
 
 const monthlySales = [80000, 150000, 250000, 500000];
@@ -305,16 +296,12 @@ const salaries = [100000, 120000, 90000, 145000];
 
 const allowances = [25000, 30000, 15000, 65000];
 
-// ================================================
 //               CALCULATION FUNCTIONS
-// ================================================
 
-// Calculate employee's total salary
 const calculateSalary = function (basicSalary, allowance) {
   return basicSalary + allowance;
 };
 
-// Calculate employee's bonus based on monthly sales
 const calculateBonus = function (sales) {
   let bonusRate = 0;
 
@@ -331,15 +318,12 @@ const calculateBonus = function (sales) {
   return sales * bonusRate;
 };
 
-// ================================================
 //                 EMPLOYEE REPORT
-// ================================================
 
 console.log("\n==============================================================");
 console.log("              EMPLOYEE SALARY & BONUS REPORT");
 console.log("==============================================================\n");
 
-// Display table headings
 console.log(
   "S/N".padEnd(6) +
     "Employee".padEnd(15) +
@@ -352,7 +336,6 @@ console.log(
 
 console.log("-".repeat(103));
 
-// Process employee records
 for (let i = 0; i < employees.length; i++) {
   const totalSalary = calculateSalary(salaries[i], allowances[i]);
   const bonusAmount = calculateBonus(monthlySales[i]);
